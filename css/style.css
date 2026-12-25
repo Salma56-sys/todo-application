@@ -107,3 +107,28 @@ footer {
     padding: 20px;
     color: #777;
 }
+@media (max-width: 600px) {
+    header {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        margin: 15px auto;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    form input, form select, form button {
+        width: 100%;
+    }
+
+    li {
+        flex-wrap: wrap;
+    }
+}
