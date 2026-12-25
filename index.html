@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize and track your daily tasks</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Add New Task</h2>
+            <form>
+                <input type="text" placeholder="Enter task title">
+                <input type="date">
+                <select>
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+                <button type="submit">Add Task</button>
+            </form>
+        </section>
+
+        <section>
+            <button>All</button>
+            <button>Active</button>
+            <button>Completed</button>
+        </section>
+
+        <section>
+            <h2>Task List</h2>
+            <ul>
+                <li>
+                    <input type="checkbox">
+                    <span>Complete HTML assignment</span>
+                    <span class="priority high">High</span>
+                    <span>2026-12-28</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+                <li>
+                    <input type="checkbox">
+                    <span>Buy groceries</span>
+                    <span class="priority medium">Medium</span>
+                    <span>2026-12-29</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+                <li>
+                    <input type="checkbox">
+                    <span>Read a book</span>
+                    <span class="priority low">Low</span>
+                    <span>2026-12-30</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+                <li class="completed">
+                    <input type="checkbox" checked>
+                    <span>Morning walk</span>
+                    <span class="priority low">Low</span>
+                    <span>2026-12-25</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+                <li>
+                    <input type="checkbox">
+                    <span>Prepare for quiz</span>
+                    <span class="priority high">High</span>
+                    <span>2027-01-01</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>My Daily Tasks - Todo Application</p>
+    </footer>
+
+</body>
+</html>
